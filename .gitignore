@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Data (downloaded/cached at runtime — not committed)
+data_cache/
+*.csv
+*.txt.gz
+
+# Trained artifacts (reproducible from training — not committed)
+artifacts/
+*.pkl
+*.joblib
+*.pt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

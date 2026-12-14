@@ -1,0 +1,11 @@
+# Core ML stack (CPU-only; no GPU required).
+numpy>=2.0
+pandas>=2.2
+scikit-learn>=1.5
+xgboost>=2.1
+matplotlib>=3.8
+joblib>=1.4
+
+# PyTorch — install the CPU build to avoid pulling large CUDA wheels:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.2

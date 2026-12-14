@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "netsentinel"
+version = "0.1.0"
+description = "A machine-learning network intrusion detection system benchmarked on NSL-KDD."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Loay Hakimi" }]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "scikit-learn>=1.5",
+    "xgboost>=2.1",
+    "matplotlib>=3.8",
+    "joblib>=1.4",
+    "torch>=2.2",
+]
+
+[project.scripts]
+netsentinel = "netsentinel.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["netsentinel*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
